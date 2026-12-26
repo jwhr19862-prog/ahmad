@@ -1,0 +1,1623 @@
+{
+  "schema_version": "1.0.0",
+  "vehicle": {
+    "make": "Toyota",
+    "model": "Avalon",
+    "model_year": 2015,
+    "generation": "XX40",
+    "engine_code": "2GR-FE",
+    "transmission_code": "U660E",
+    "protocol": "ISO 15765-4 CAN (11 bit ID, 500 kbaud)",
+    "elm_protocol_preset": "ATSP6"
+  },
+  "counts": {
+    "dtc_total": 88,
+    "dtc_p": 71,
+    "dtc_c": 2,
+    "dtc_b": 7,
+    "dtc_u": 8,
+    "obd_commands": 33,
+    "ecu_addresses": 7,
+    "uds_services": 9,
+    "programming_procedures": 7
+  },
+  "dtc_codes": [
+    {
+      "code": "B1650",
+      "system": "Body (SRS Airbag)",
+      "description": "خلل في نظام تصنيف الراكب الأمامي (Occupant Classification System)",
+      "module": "SRS",
+      "tx": "780",
+      "rx": "788",
+      "command": "1902FF",
+      "source": "toyota_srs_reference",
+      "verification_status": "VERIFIED_TOYOTA_ENHANCED"
+    },
+    {
+      "code": "B1800",
+      "system": "Body (SRS Airbag)",
+      "description": "قصر في دائرة وسادة السائق (D Squib Short)",
+      "module": "SRS",
+      "tx": "780",
+      "rx": "788",
+      "command": "1902FF",
+      "source": "toyota_srs_reference",
+      "verification_status": "VERIFIED_TOYOTA_ENHANCED"
+    },
+    {
+      "code": "B1801",
+      "system": "Body (SRS Airbag)",
+      "description": "دائرة مفتوحة في وسادة السائق (D Squib Open)",
+      "module": "SRS",
+      "tx": "780",
+      "rx": "788",
+      "command": "1902FF",
+      "source": "toyota_srs_reference",
+      "verification_status": "VERIFIED_TOYOTA_ENHANCED"
+    },
+    {
+      "code": "B1811",
+      "system": "Body (SRS Airbag)",
+      "description": "دائرة مفتوحة في المرحلة الثانية لوسادة السائق (2nd Step Open)",
+      "module": "SRS",
+      "tx": "780",
+      "rx": "788",
+      "command": "1902FF",
+      "source": "toyota_srs_reference",
+      "verification_status": "VERIFIED_TOYOTA_ENHANCED"
+    },
+    {
+      "code": "B1812",
+      "system": "Body (SRS Airbag)",
+      "description": "قصر إلى الأرض في المرحلة الثانية لوسادة السائق",
+      "module": "SRS",
+      "tx": "780",
+      "rx": "788",
+      "command": "1902FF",
+      "source": "toyota_srs_reference",
+      "verification_status": "VERIFIED_TOYOTA_ENHANCED"
+    },
+    {
+      "code": "B1863",
+      "system": "Body (SRS Airbag)",
+      "description": "قصر إلى الموجب (+B) في دائرة وسادة الركبة للسائق",
+      "module": "SRS",
+      "tx": "780",
+      "rx": "788",
+      "command": "1902FF",
+      "source": "toyota_srs_reference",
+      "verification_status": "VERIFIED_TOYOTA_ENHANCED"
+    },
+    {
+      "code": "B1875",
+      "system": "Body (SRS Airbag)",
+      "description": "قصر في دائرة وسادة مقعد الراكب الأمامي",
+      "module": "SRS",
+      "tx": "780",
+      "rx": "788",
+      "command": "1902FF",
+      "source": "toyota_srs_reference",
+      "verification_status": "VERIFIED_TOYOTA_ENHANCED"
+    },
+    {
+      "code": "C1201",
+      "system": "Chassis (ABS/VSC)",
+      "description": "كود مؤشر (Pointer): خلل في نظام التحكم بالمحرك ECM يظهر في ABS/VSC",
+      "module": "ABS_VSC",
+      "tx": "7B0",
+      "rx": "7B8",
+      "command": "1902FF",
+      "source": "toyota_abs_reference",
+      "verification_status": "VERIFIED_TOYOTA_ENHANCED"
+    },
+    {
+      "code": "C1241",
+      "system": "Chassis (ABS/VSC)",
+      "description": "جهد بطارية منخفض أو مرتفع بشكل غير طبيعي لوحدة Skid Control / ABS",
+      "module": "ABS_VSC",
+      "tx": "7B0",
+      "rx": "7B8",
+      "command": "1902FF",
+      "source": "toyota_abs_reference",
+      "verification_status": "VERIFIED_TOYOTA_ENHANCED"
+    },
+    {
+      "code": "P0015",
+      "system": "Powertrain (2GR-FE)",
+      "description": "تأخر مفرط في توقيت عمود الكامات B – بنك 1 (العادم VVT-i)",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_2gr_fe_reference",
+      "verification_status": "VERIFIED_SAE_TOYOTA"
+    },
+    {
+      "code": "P0017",
+      "system": "Powertrain (2GR-FE)",
+      "description": "عدم تطابق إشارة عمود الكرنك مع الكامات – بنك 1 حساس B",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_2gr_fe_reference",
+      "verification_status": "VERIFIED_SAE_TOYOTA"
+    },
+    {
+      "code": "P0047",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "جهد منخفض بدائرة التحكم بضغط الشحن (يرتبط غالبًا بمحركات مزودة بشاحن)",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0100",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "خلل في دائرة قياس تدفق الهواء",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0105",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "خلل في دائرة حساس ضغط مجمع السحب",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0106",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "قراءة ضغط مجمع السحب خارج النطاق المتوقع",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0107",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "جهد منخفض في دائرة حساس ضغط مجمع السحب",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0108",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "جهد مرتفع في دائرة حساس ضغط مجمع السحب",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0110",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "خلل في دائرة حساس حرارة هواء السحب",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0113",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "جهد مرتفع غير طبيعي في حساس حرارة هواء السحب",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0115",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "خلل في دائرة حساس حرارة سائل التبريد",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0116",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "نطاق أداء حساس حرارة سائل التبريد غير صحيح",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0117",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "جهد منخفض في حساس حرارة سائل التبريد",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0118",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "جهد مرتفع في حساس حرارة سائل التبريد",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0120",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "خلل في دائرة حساس موضع الخانق",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0128",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "حرارة سائل التبريد أقل من درجة التحكّم؛ افحص الثرموستات",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0130",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "خلل في دائرة حساس الأكسجين",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0133",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "استجابة بطيئة لحساس الأكسجين في البنك 1",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0135",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "خلل في التسخين الخاص بحساس الأكسجين للبنك 1",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0141",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "خلل في تسخين حساس الأكسجين للبنك 1 الحساس الثاني",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0171",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "خليط الوقود والهواء فقير في البنك 1",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0172",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "خليط الوقود والهواء غني في البنك 1",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0174",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "خليط الوقود والهواء فقير في البنك 2",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0221",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "خلل في نطاق أو أداء حساس الخانق",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0300",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "اكتشاف اختلال احتراق عشوائي أو متعدد",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0301",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "اختلال احتراق في الأسطوانة 1",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0302",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "اختلال احتراق في الأسطوانة 2",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0303",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "اختلال احتراق في الأسطوانة 3",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0304",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "اختلال احتراق في الأسطوانة 4",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0305",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "اختلال احتراق في الأسطوانة 5",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0306",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "اختلال احتراق في الأسطوانة 6",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0351",
+      "system": "Powertrain (2GR-FE)",
+      "description": "خلل في دائرة كويل الإشعال A (الأسطوانة 1)",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_2gr_fe_reference",
+      "verification_status": "VERIFIED_SAE_TOYOTA"
+    },
+    {
+      "code": "P0352",
+      "system": "Powertrain (2GR-FE)",
+      "description": "خلل في دائرة كويل الإشعال B (الأسطوانة 2)",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_2gr_fe_reference",
+      "verification_status": "VERIFIED_SAE_TOYOTA"
+    },
+    {
+      "code": "P0353",
+      "system": "Powertrain (2GR-FE)",
+      "description": "خلل في دائرة كويل الإشعال C (الأسطوانة 3)",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_2gr_fe_reference",
+      "verification_status": "VERIFIED_SAE_TOYOTA"
+    },
+    {
+      "code": "P0354",
+      "system": "Powertrain (2GR-FE)",
+      "description": "خلل في دائرة كويل الإشعال D (الأسطوانة 4)",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_2gr_fe_reference",
+      "verification_status": "VERIFIED_SAE_TOYOTA"
+    },
+    {
+      "code": "P0355",
+      "system": "Powertrain (2GR-FE)",
+      "description": "خلل في دائرة كويل الإشعال E (الأسطوانة 5)",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_2gr_fe_reference",
+      "verification_status": "VERIFIED_SAE_TOYOTA"
+    },
+    {
+      "code": "P0356",
+      "system": "Powertrain (2GR-FE)",
+      "description": "خلل في دائرة كويل الإشعال F (الأسطوانة 6)",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_2gr_fe_reference",
+      "verification_status": "VERIFIED_SAE_TOYOTA"
+    },
+    {
+      "code": "P0420",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "كفاءة المحول الحفاز أقل من الحد في البنك 1",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0430",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "كفاءة المحول الحفاز أقل من الحد في البنك 2",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0440",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "خلل في نظام التحكم بأبخرة الوقود",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0441",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "تدفق تطهير أبخرة الوقود غير صحيح",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0442",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "تسرّب صغير في نظام أبخرة الوقود",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0455",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "تسرّب كبير في نظام أبخرة الوقود",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0500",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "خلل في إشارة حساس سرعة السيارة",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0504",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "خلل في توصيل مفتاح فرامل القدمين",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0606",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "خلل داخلي في وحدة ECM/PCM",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0617",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "جهد بدء التشغيل مرتفع جدًا؛ افحص دائرة المفتاح/الاستارت",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0657",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "خلل في مصدر الجهد المرجعي للوحدة",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0700",
+      "system": "Powertrain (ECM/OBD-II)",
+      "description": "وحدة ناقل الحركة تطلب فحصًا؛ يلزم جهاز يدعم TCM لقراءة التفاصيل",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "P0711",
+      "system": "Transmission (U660E)",
+      "description": "أداء/نطاق حساس حرارة زيت القير ATF (Sensor A)",
+      "module": "TCM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_u660e_reference",
+      "verification_status": "VERIFIED_TOYOTA_U660E"
+    },
+    {
+      "code": "P0712",
+      "system": "Transmission (U660E)",
+      "description": "جهد منخفض في دائرة حساس حرارة زيت القير ATF",
+      "module": "TCM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_u660e_reference",
+      "verification_status": "VERIFIED_TOYOTA_U660E"
+    },
+    {
+      "code": "P0715",
+      "system": "Transmission (U660E)",
+      "description": "خلل في دائرة حساس سرعة الدخل/التوربين (NT)",
+      "module": "TCM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_u660e_reference",
+      "verification_status": "VERIFIED_TOYOTA_U660E"
+    },
+    {
+      "code": "P0717",
+      "system": "Transmission (U660E)",
+      "description": "انقطاع إشارة حساس سرعة الدخل (NT)",
+      "module": "TCM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_u660e_reference",
+      "verification_status": "VERIFIED_TOYOTA_U660E"
+    },
+    {
+      "code": "P0724",
+      "system": "Transmission (U660E)",
+      "description": "جهد مرتفع في دائرة مفتاح الفرامل B",
+      "module": "TCM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_u660e_reference",
+      "verification_status": "VERIFIED_TOYOTA_U660E"
+    },
+    {
+      "code": "P0741",
+      "system": "Transmission (U660E)",
+      "description": "أداء صمام قفل محول العزم (TCC / SL)",
+      "module": "TCM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_u660e_reference",
+      "verification_status": "VERIFIED_TOYOTA_U660E"
+    },
+    {
+      "code": "P0746",
+      "system": "Transmission (U660E)",
+      "description": "أداء صمام التحكم بالضغط A (SL1)",
+      "module": "TCM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_u660e_reference",
+      "verification_status": "VERIFIED_TOYOTA_U660E"
+    },
+    {
+      "code": "P0748",
+      "system": "Transmission (U660E)",
+      "description": "خلل كهربائي في صمام التحكم بالضغط A (SL1)",
+      "module": "TCM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_u660e_reference",
+      "verification_status": "VERIFIED_TOYOTA_U660E"
+    },
+    {
+      "code": "P0776",
+      "system": "Transmission (U660E)",
+      "description": "أداء صمام التحكم بالضغط B (SL2)",
+      "module": "TCM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_u660e_reference",
+      "verification_status": "VERIFIED_TOYOTA_U660E"
+    },
+    {
+      "code": "P0778",
+      "system": "Transmission (U660E)",
+      "description": "خلل كهربائي في صمام التحكم بالضغط B (SL2)",
+      "module": "TCM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_u660e_reference",
+      "verification_status": "VERIFIED_TOYOTA_U660E"
+    },
+    {
+      "code": "P0791",
+      "system": "Transmission (U660E)",
+      "description": "خلل في دائرة حساس سرعة العمود الوسطي A (NC)",
+      "module": "TCM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_u660e_reference",
+      "verification_status": "VERIFIED_TOYOTA_U660E"
+    },
+    {
+      "code": "P0793",
+      "system": "Transmission (U660E)",
+      "description": "لا توجد إشارة من حساس سرعة العمود الوسطي A",
+      "module": "TCM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_u660e_reference",
+      "verification_status": "VERIFIED_TOYOTA_U660E"
+    },
+    {
+      "code": "P0796",
+      "system": "Transmission (U660E)",
+      "description": "أداء صمام التحكم بالضغط C (SL3)",
+      "module": "TCM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_u660e_reference",
+      "verification_status": "VERIFIED_TOYOTA_U660E"
+    },
+    {
+      "code": "P0798",
+      "system": "Transmission (U660E)",
+      "description": "خلل كهربائي في صمام التحكم بالضغط C (SL3)",
+      "module": "TCM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_u660e_reference",
+      "verification_status": "VERIFIED_TOYOTA_U660E"
+    },
+    {
+      "code": "P0990",
+      "system": "Transmission (U660E)",
+      "description": "جهد مرتفع في حساس/مفتاح ضغط زيت القير E",
+      "module": "TCM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_u660e_reference",
+      "verification_status": "VERIFIED_TOYOTA_U660E"
+    },
+    {
+      "code": "P2714",
+      "system": "Transmission (U660E)",
+      "description": "أداء صمام التحكم بالضغط D (SLT – ضغط الخط الرئيسي)",
+      "module": "TCM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_u660e_reference",
+      "verification_status": "VERIFIED_TOYOTA_U660E"
+    },
+    {
+      "code": "P2716",
+      "system": "Transmission (U660E)",
+      "description": "خلل كهربائي في صمام التحكم بالضغط D (SLT)",
+      "module": "TCM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_u660e_reference",
+      "verification_status": "VERIFIED_TOYOTA_U660E"
+    },
+    {
+      "code": "P2757",
+      "system": "Transmission (U660E)",
+      "description": "أداء صمام التحكم بضغط قفل محول العزم (SLU)",
+      "module": "TCM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_u660e_reference",
+      "verification_status": "VERIFIED_TOYOTA_U660E"
+    },
+    {
+      "code": "P2759",
+      "system": "Transmission (U660E)",
+      "description": "خلل كهربائي في دائرة صمام التحكم (SLU)",
+      "module": "TCM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_u660e_reference",
+      "verification_status": "VERIFIED_TOYOTA_U660E"
+    },
+    {
+      "code": "P2769",
+      "system": "Transmission (U660E)",
+      "description": "قصر إلى الأرض في دائرة صمام قفل محول العزم (SL)",
+      "module": "TCM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_u660e_reference",
+      "verification_status": "VERIFIED_TOYOTA_U660E"
+    },
+    {
+      "code": "P2770",
+      "system": "Transmission (U660E)",
+      "description": "دائرة مفتوحة في صمام قفل محول العزم (SL)",
+      "module": "TCM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_u660e_reference",
+      "verification_status": "VERIFIED_TOYOTA_U660E"
+    },
+    {
+      "code": "P2808",
+      "system": "Transmission (U660E)",
+      "description": "أداء صمام التحكم بالضغط G (SL4)",
+      "module": "TCM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "03 / 07 / 0A",
+      "source": "toyota_u660e_reference",
+      "verification_status": "VERIFIED_TOYOTA_U660E"
+    },
+    {
+      "code": "U0001",
+      "system": "Network (CAN Bus)",
+      "description": "خلل في ناقل الاتصال CAN عالي السرعة (Bus Off)",
+      "module": "CAN_BUS",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "03 / 1902FF",
+      "source": "toyota_can_reference",
+      "verification_status": "VERIFIED_SAE_TOYOTA"
+    },
+    {
+      "code": "U0100",
+      "system": "Network (CAN Bus)",
+      "description": "فقدان الاتصال مع وحدة التحكم بالمحرك ECM/PCM A",
+      "module": "CAN_BUS",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "03 / 1902FF",
+      "source": "toyota_can_reference",
+      "verification_status": "VERIFIED_SAE_TOYOTA"
+    },
+    {
+      "code": "U0101",
+      "system": "Network (CAN Bus)",
+      "description": "فقدان الاتصال مع وحدة ناقل الحركة TCM",
+      "module": "CAN_BUS",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "03 / 1902FF",
+      "source": "toyota_can_reference",
+      "verification_status": "VERIFIED_SAE_TOYOTA"
+    },
+    {
+      "code": "U0121",
+      "system": "Network (CAN Bus)",
+      "description": "فقدان الاتصال مع وحدة ABS",
+      "module": "CAN_BUS",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "03 / 1902FF",
+      "source": "toyota_can_reference",
+      "verification_status": "VERIFIED_SAE_TOYOTA"
+    },
+    {
+      "code": "U0122",
+      "system": "Network (CAN Bus)",
+      "description": "فقدان الاتصال مع وحدة التحكم بالثبات VSC / Skid Control",
+      "module": "CAN_BUS",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "03 / 1902FF",
+      "source": "toyota_can_reference",
+      "verification_status": "VERIFIED_SAE_TOYOTA"
+    },
+    {
+      "code": "U0140",
+      "system": "Network (CAN Bus)",
+      "description": "فقدان الاتصال مع وحدة التحكم بالهيكل BCM",
+      "module": "CAN_BUS",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "03 / 1902FF",
+      "source": "toyota_can_reference",
+      "verification_status": "VERIFIED_SAE_TOYOTA"
+    },
+    {
+      "code": "U0142",
+      "system": "Network (CAN Bus)",
+      "description": "فقدان الاتصال مع وحدة الهيكل الرئيسية Main Body ECU / BCM B",
+      "module": "CAN_BUS",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "03 / 1902FF",
+      "source": "toyota_can_reference",
+      "verification_status": "VERIFIED_SAE_TOYOTA"
+    },
+    {
+      "code": "U0155",
+      "system": "Network (CAN Bus)",
+      "description": "فقدان الاتصال مع لوحة العدادات Instrument Cluster / Meter",
+      "module": "CAN_BUS",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "03 / 1902FF",
+      "source": "toyota_can_reference",
+      "verification_status": "VERIFIED_SAE_TOYOTA"
+    }
+  ],
+  "obd_commands": [
+    {
+      "code": "0100",
+      "system": "OBD-II Mode 01",
+      "description": "PIDs المدعومة 01–20",
+      "module": "ECM",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "0100",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "0101",
+      "system": "OBD-II Mode 01",
+      "description": "حالة جاهزية أنظمة الانبعاثات Readiness",
+      "module": "ECM",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "0101",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "0104",
+      "system": "OBD-II Mode 01",
+      "description": "حمل المحرك المحسوب (Engine Load)",
+      "module": "ECM",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "0104",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "0105",
+      "system": "OBD-II Mode 01",
+      "description": "حرارة سائل التبريد (Coolant Temp)",
+      "module": "ECM",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "0105",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "0106",
+      "system": "OBD-II Mode 01",
+      "description": "تصحيح الوقود قصير المدى – بنك 1 (STFT B1)",
+      "module": "ECM",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "0106",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "0107",
+      "system": "OBD-II Mode 01",
+      "description": "تصحيح الوقود طويل المدى – بنك 1 (LTFT B1)",
+      "module": "ECM",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "0107",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "0108",
+      "system": "OBD-II Mode 01",
+      "description": "تصحيح الوقود قصير المدى – بنك 2 (STFT B2)",
+      "module": "ECM",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "0108",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "0109",
+      "system": "OBD-II Mode 01",
+      "description": "تصحيح الوقود طويل المدى – بنك 2 (LTFT B2)",
+      "module": "ECM",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "0109",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "010A",
+      "system": "OBD-II Mode 01",
+      "description": "ضغط الوقود (Fuel Pressure)",
+      "module": "ECM",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "010A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "010C",
+      "system": "OBD-II Mode 01",
+      "description": "دوران المحرك (RPM)",
+      "module": "ECM",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "010C",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "010D",
+      "system": "OBD-II Mode 01",
+      "description": "سرعة السيارة (Vehicle Speed)",
+      "module": "ECM",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "010D",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "010E",
+      "system": "OBD-II Mode 01",
+      "description": "توقيت الإشعال (Ignition Timing)",
+      "module": "ECM",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "010E",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "010F",
+      "system": "OBD-II Mode 01",
+      "description": "حرارة هواء السحب (Intake Air Temp)",
+      "module": "ECM",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "010F",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "0110",
+      "system": "OBD-II Mode 01",
+      "description": "تدفق الهواء (MAF)",
+      "module": "ECM",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "0110",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "0111",
+      "system": "OBD-II Mode 01",
+      "description": "فتحة الخانق (Throttle Position)",
+      "module": "ECM",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "0111",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "0114",
+      "system": "OBD-II Mode 01",
+      "description": "حساس الأكسجين B1S1",
+      "module": "ECM",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "0114",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "0142",
+      "system": "OBD-II Mode 01",
+      "description": "جهد وحدة التحكم / البطارية",
+      "module": "ECM",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "0142",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "020500",
+      "system": "OBD-II Mode 02",
+      "description": "إطار التجميد – حرارة سائل التبريد",
+      "module": "ECM",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "020500",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "020C00",
+      "system": "OBD-II Mode 02",
+      "description": "إطار التجميد – RPM",
+      "module": "ECM",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "020C00",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "020D00",
+      "system": "OBD-II Mode 02",
+      "description": "إطار التجميد – السرعة",
+      "module": "ECM",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "020D00",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "020F00",
+      "system": "OBD-II Mode 02",
+      "description": "إطار التجميد – حرارة هواء السحب",
+      "module": "ECM",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "020F00",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "03",
+      "system": "OBD-II Mode 03",
+      "description": "قراءة أكواد الأعطال المخزنة",
+      "module": "ECM",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "03",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "04",
+      "system": "OBD-II Mode 04",
+      "description": "مسح أكواد الأعطال وإعادة ضبط الجاهزية",
+      "module": "ECM",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "04",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "06",
+      "system": "OBD-II Mode 06",
+      "description": "نتائج مراقبة الأنظمة",
+      "module": "ECM",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "06",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "07",
+      "system": "OBD-II Mode 07",
+      "description": "قراءة أكواد الأعطال المعلّقة",
+      "module": "ECM",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "07",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "0902",
+      "system": "OBD-II Mode 09",
+      "description": "قراءة رقم الهيكل VIN",
+      "module": "ECM",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "0902",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "0A",
+      "system": "OBD-II Mode 0A",
+      "description": "قراءة أكواد الأعطال الدائمة",
+      "module": "ECM",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "code": "1902AF",
+      "system": "UDS Service 19",
+      "description": "قراءة الأعطال المعزّزة لـ ECM",
+      "module": "ECM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "1902AF",
+      "source": "avalon_app_existing",
+      "verification_status": "NEEDS_HARDWARE_CHECK"
+    },
+    {
+      "code": "1902FF",
+      "system": "UDS Service 19",
+      "description": "قراءة الأعطال المعزّزة (ABS/SRS/AC)",
+      "module": "MULTI",
+      "tx": "7B0/780/7C4",
+      "rx": "7B8/788/7CC",
+      "command": "1902FF",
+      "source": "avalon_app_existing",
+      "verification_status": "NEEDS_HARDWARE_CHECK"
+    },
+    {
+      "code": "2182",
+      "system": "Toyota Mode 21",
+      "description": "حرارة زيت القير ATF (نطاق معايرة U660E: 85–90°C)",
+      "module": "ECM/TCM",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "2182",
+      "source": "avalon_app_existing+toyota_tsb",
+      "verification_status": "NEEDS_SCALE_CHECK_VS_TECHSTREAM"
+    },
+    {
+      "code": "0904",
+      "system": "OBD-II Mode 09",
+      "description": "معرف المعايرة (Calibration ID / CalID)",
+      "module": "ECM/TCM",
+      "tx": "7DF",
+      "rx": "7E8/7E9",
+      "command": "0904",
+      "source": "sae_j1979_standard",
+      "verification_status": "VERIFIED_READ_ONLY"
+    },
+    {
+      "code": "0906",
+      "system": "OBD-II Mode 09",
+      "description": "رقم التحقق من المعايرة (CVN)",
+      "module": "ECM/TCM",
+      "tx": "7DF",
+      "rx": "7E8/7E9",
+      "command": "0906",
+      "source": "sae_j1979_standard",
+      "verification_status": "VERIFIED_READ_ONLY"
+    },
+    {
+      "code": "090A",
+      "system": "OBD-II Mode 09",
+      "description": "اسم وحدة التحكم الإلكترونية (ECU Name)",
+      "module": "ECM/TCM",
+      "tx": "7DF",
+      "rx": "7E8/7E9",
+      "command": "090A",
+      "source": "sae_j1979_standard",
+      "verification_status": "VERIFIED_READ_ONLY"
+    }
+  ],
+  "ecu_addresses": [
+    {
+      "module": "BROADCAST",
+      "system": "OBD-II Functional",
+      "tx": "7DF",
+      "rx": "7E8",
+      "command": "0100/03/04/07/0A",
+      "source": "avalon_app_existing",
+      "verification_status": "VERIFIED_STANDARD_OBD2"
+    },
+    {
+      "module": "ECM",
+      "system": "Engine Control",
+      "tx": "7E0",
+      "rx": "7E8",
+      "command": "0100/1902AF/2182",
+      "source": "avalon_app_existing+toyota_txt",
+      "verification_status": "VERIFIED_ON_USER_LOG"
+    },
+    {
+      "module": "TCM",
+      "system": "Transmission Control",
+      "tx": null,
+      "rx": "7E9",
+      "command": "Calibration/Status",
+      "source": "معرفات تويوتا.txt",
+      "verification_status": "UNVERIFIED_TX_AND_ENHANCED_READ_ON_HARDWARE"
+    },
+    {
+      "module": "ABS_VSC",
+      "system": "ABS / VSC / Skid Control",
+      "tx": "7B0",
+      "rx": "7B8",
+      "command": "1902FF",
+      "source": "avalon_app_existing+toyota_can_dbc",
+      "verification_status": "NEEDS_HARDWARE_CHECK"
+    },
+    {
+      "module": "SRS",
+      "system": "SRS / Airbag",
+      "tx": "780",
+      "rx": "788",
+      "command": "1902FF",
+      "source": "avalon_app_existing",
+      "verification_status": "NEEDS_HARDWARE_CHECK"
+    },
+    {
+      "module": "METER",
+      "system": "Instrument Cluster",
+      "tx": "7C0",
+      "rx": "7C8",
+      "command": "Mode 21",
+      "source": "toyota_can_dbc",
+      "verification_status": "NEEDS_HARDWARE_CHECK"
+    },
+    {
+      "module": "AC_SYSTEM",
+      "system": "A/C System",
+      "tx": "7C4",
+      "rx": "7CC",
+      "command": "1902FF",
+      "source": "avalon_app_existing",
+      "verification_status": "NEEDS_HARDWARE_CHECK"
+    }
+  ],
+  "vehicle_identifiers": [
+    {
+      "field": "VIN",
+      "value": "T1BK1EB8FU175936",
+      "length": 16,
+      "source": "معرفات تويوتا.txt",
+      "verification_status": "UNVERIFIED_16_CHAR_VIN_INCOMPLETE",
+      "note": "رقم VIN القياسي يتكون من 17 محرفاً؛ هذه القيمة تحتوي 16 محرفاً فقط ولم يتم استكمالها تلقائياً."
+    },
+    {
+      "field": "CAL_ID_ECM",
+      "value": "07",
+      "source": "معرفات تويوتا.txt",
+      "verification_status": "UNVERIFIED_SHORT_VALUE",
+      "note": "قيمة قصيرة مقتطعة محتملة — يلزم إعادة القراءة عبر 0904."
+    },
+    {
+      "field": "CAL_ID_TCM",
+      "value": "95360707100",
+      "source": "معرفات تويوتا.txt",
+      "verification_status": "USER_LOG_UNCONFIRMED_HARDWARE"
+    },
+    {
+      "field": "CAL_ID_CLUSTER",
+      "value": "838000751102",
+      "source": "معرفات تويوتا.txt",
+      "verification_status": "USER_LOG_UNCONFIRMED_HARDWARE"
+    },
+    {
+      "field": "CVN_ECM",
+      "value": "EB79644C2C411C65",
+      "source": "معرفات تويوتا.txt",
+      "verification_status": "USER_LOG_UNCONFIRMED_HARDWARE"
+    },
+    {
+      "field": "CVN_TCM",
+      "value": "DCF288D1",
+      "source": "معرفات تويوتا.txt",
+      "verification_status": "USER_LOG_UNCONFIRMED_HARDWARE"
+    },
+    {
+      "field": "PART_NUMBERS_UNIQUE",
+      "value": [
+        "3061",
+        "7010",
+        "7020",
+        "7050",
+        "7051",
+        "7080",
+        "7090",
+        "7350",
+        "7531",
+        "7540"
+      ],
+      "source": "معرفات تويوتا.txt",
+      "verification_status": "USER_LOG_UNCONFIRMED_HARDWARE"
+    }
+  ],
+  "uds_programming_services": [
+    {
+      "sid": "10",
+      "subfunctions": "01 (Default) / 02 (Programming) / 03 (Extended)",
+      "name": "DiagnosticSessionControl",
+      "description": "التحكم في نوع جلسة التشخيص أو البرمجة",
+      "safety_level": "CAUTION_SESSION_CONTROL",
+      "elm327_auto_send_allowed": false,
+      "standard": "ISO 14229 (UDS)"
+    },
+    {
+      "sid": "11",
+      "subfunctions": "01 (Hard Reset) / 03 (Soft Reset)",
+      "name": "ECUReset",
+      "description": "إعادة تشغيل وحدة التحكم الإلكترونية",
+      "safety_level": "CAUTION_RESET",
+      "elm327_auto_send_allowed": false,
+      "standard": "ISO 14229 (UDS)"
+    },
+    {
+      "sid": "22",
+      "subfunctions": "DID (2 bytes)",
+      "name": "ReadDataByIdentifier",
+      "description": "قراءة معرّفات البيانات الحية ومعلومات السوفتوير (DID)",
+      "safety_level": "READ_ONLY_SAFE_WITH_VERIFIED_DID",
+      "elm327_auto_send_allowed": false,
+      "standard": "ISO 14229 (UDS)"
+    },
+    {
+      "sid": "27",
+      "subfunctions": "Seed / Key pairs",
+      "name": "SecurityAccess",
+      "description": "مصادقة الأمان المصنعية (خوارزمية Seed/Key خاصة بتويوتا — لا تُخمّن)",
+      "safety_level": "RESTRICTED_OEM_SECURITY",
+      "elm327_auto_send_allowed": false,
+      "standard": "ISO 14229 (UDS)"
+    },
+    {
+      "sid": "2E",
+      "subfunctions": "DID + Data",
+      "name": "WriteDataByIdentifier",
+      "description": "كتابة بيانات أو إعدادات داخل الوحدة (يتطلب جلسة موسعة ومصادقة 27)",
+      "safety_level": "WRITE_PROTECTED_DO_NOT_BLIND_SEND",
+      "elm327_auto_send_allowed": false,
+      "standard": "ISO 14229 (UDS)"
+    },
+    {
+      "sid": "31",
+      "subfunctions": "01 (Start) / 02 (Stop) / 03 (Results)",
+      "name": "RoutineControl",
+      "description": "تشغيل روتينات المعايرة والفحص النشط داخل الوحدة",
+      "safety_level": "CAUTION_ACTIVE_ROUTINE",
+      "elm327_auto_send_allowed": false,
+      "standard": "ISO 14229 (UDS)"
+    },
+    {
+      "sid": "34",
+      "subfunctions": "Format + Address/Size",
+      "name": "RequestDownload",
+      "description": "بدء جلسة تنزيل ملف فيرموير إلى الوحدة (Reflash)",
+      "safety_level": "FLASH_ONLY_J2534_CUW",
+      "elm327_auto_send_allowed": false,
+      "standard": "ISO 14229 (UDS)"
+    },
+    {
+      "sid": "36",
+      "subfunctions": "BlockSeq + Data",
+      "name": "TransferData",
+      "description": "نقل كتل بيانات السوفتوير أثناء البرمجة",
+      "safety_level": "FLASH_ONLY_J2534_CUW",
+      "elm327_auto_send_allowed": false,
+      "standard": "ISO 14229 (UDS)"
+    },
+    {
+      "sid": "37",
+      "subfunctions": "—",
+      "name": "RequestTransferExit",
+      "description": "إنهاء نقل بيانات الفيرموير والتحقق منها",
+      "safety_level": "FLASH_ONLY_J2534_CUW",
+      "elm327_auto_send_allowed": false,
+      "standard": "ISO 14229 (UDS)"
+    }
+  ],
+  "programming_procedures": [
+    {
+      "id": "ECU_REFLASH",
+      "module": "ECM/TCM",
+      "title": "تحديث السوفتوير (ECU Reflash / Calibration Update)",
+      "tool_required": "Toyota TIS Techstream + J2534 Pass-Thru + ملف .cuw رسمي",
+      "preconditions": "مطابقة CalID/CVN عبر 0904/0906 ومثبت جهد بطارية 13.0–13.5V",
+      "elm327_supported": false
+    },
+    {
+      "id": "U660E_RESET_MEMORY",
+      "module": "TCM (U660E)",
+      "title": "إعادة ضبط قيم تعلم القير (Reset Memory)",
+      "tool_required": "Techstream Utility أو جهاز ثنائي الاتجاه",
+      "preconditions": "بعد تغيير زيت WS ATF أو صيانة جسم البلوف/الكلتشات",
+      "elm327_supported": false
+    },
+    {
+      "id": "ZERO_POINT_CAL",
+      "module": "ABS / VSC",
+      "title": "معايرة نقطة الصفر لحساس الانزلاق وزاوية الدركسون",
+      "tool_required": "Techstream Utility",
+      "preconditions": "أرض مستوية + العجلات مستقيمة (بعد ميزان أو صيانة ABS)",
+      "elm327_supported": false
+    },
+    {
+      "id": "TPMS_ID_REG",
+      "module": "TPMS",
+      "title": "تسجيل معرّفات حساسات ضغط الإطارات (ID Registration)",
+      "tool_required": "Techstream Utility",
+      "preconditions": "قراءة معرّفات الحساسات الأربعة قبل البدء (مهلة 5 دقائق)",
+      "elm327_supported": false
+    },
+    {
+      "id": "CUSTOMIZE_SETTINGS",
+      "module": "BCM / Main Body",
+      "title": "تخصيص الإعدادات (Customize)",
+      "tool_required": "Techstream Customize",
+      "preconditions": "أقفال الأبواب، إنارة الداخلية، جرس الحزام، فتح النوافذ، المكيف",
+      "elm327_supported": false
+    },
+    {
+      "id": "SMART_KEY_IMMO",
+      "module": "Entry & Start / Smart Key",
+      "title": "برمجة المفاتيح الذكية والإيموبلايزر",
+      "tool_required": "Techstream + رمز Seed/Passcode مصرح به من TIS",
+      "preconditions": "إثبات ملكية وصلاحية فنية معتمدة",
+      "elm327_supported": false
+    },
+    {
+      "id": "THROTTLE_IDLE_RELEARN",
+      "module": "ECM (2GR-FE)",
+      "title": "إعادة تعلم الخانق وخمول المحرك (Idle Relearn)",
+      "tool_required": "إجراء يدوي أو Techstream",
+      "preconditions": "بعد تنظيف البوابة أو فصل البطارية حتى وصول المحرك لحرارة التشغيل",
+      "elm327_supported": false
+    }
+  ]
+}
