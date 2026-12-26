@@ -25,6 +25,7 @@ class MainActivity : Activity() {
     @Volatile private var socket: BluetoothSocket? = null
     @Volatile private var input: InputStream? = null
     @Volatile private var output: OutputStream? = null
+    @Volatile private var adapterSupportsCanHeaders = false
     private val monitoring = AtomicBoolean(false)
     private val paired = mutableListOf<BluetoothDevice>()
     private lateinit var deviceSpinner: Spinner
@@ -236,6 +237,14 @@ class MainActivity : Activity() {
                 input = s.inputStream
                 output = s.outputStream
                 val init = listOf("ATZ", "ATE0", "ATL0", "ATS0", "ATH0", "ATAT1", "ATSP0").map { it to send(it) }
+                val txHeaderProbe = send("ATSH7DF", 1800)
+                val rxFilterProbe = send("ATCRA7E8", 1800)
+                val clearFilter = send("ATCRA", 1800)
+                adapterSupportsCanHeaders =
+                    txHeaderProbe.contains("OK", ignoreCase = true) &&
+                    rxFilterProbe.contains("OK", ignoreCase = true) &&
+                    clearFilter.contains("OK", ignoreCase = true)
+                send("ATSH7E0", 1800)
                 runOnUiThread { status.text = "● متصل"; status.setTextColor(mint); connectButton.text = "إعادة الاتصال" }
                 append("تم الاتصال بالمحول وتهيئته.\n" + init.joinToString("\n") { "${it.first}: ${it.second}" })
             } catch (e: Exception) {
@@ -290,7 +299,7 @@ class MainActivity : Activity() {
         }
     }
 
-    private fun closeSocket() { try { socket?.close() } catch (_: Exception) {}; socket = null; input = null; output = null }
+    private fun closeSocket() { try { socket?.close() } catch (_: Exception) {}; socket = null; input = null; output = null; adapterSupportsCanHeaders = false }
     private fun disconnect(message: String) { monitoring.set(false); closeSocket(); status.text = "● غير متصل"; status.setTextColor(0xFFFFC857.toInt()); append(message) }
 
     private fun send(command: String, timeoutMs: Long = 2200): String = synchronized(ioLock) {
@@ -416,7 +425,49 @@ class MainActivity : Activity() {
         if (!connected()) { append("اتصل بالمحول أولاً."); return }
         AlertDialog.Builder(this).setTitle("تأكيد مسح الأكواد")
             .setMessage("المسح لا يصلح سبب العطل وقد يحذف بيانات مهمة ويعيد ضبط readiness. اقرأ الأكواد واحفظها أولاً. هل تريد تنفيذ المسح؟")
-            .setNegativeButton("إلغاء", null).setPositiveButton("مسح الأكواد") { _, _ -> thread { try { append("استجابة المسح:\n${send("04", 5000)}") } catch(e: Exception) { append("فشل المسح: ${e.message}") } } }.show()
+            .setNegativeButton("إلغاء", null)
+            .setPositiveButton("مسح الأكواد") { _, _ ->
+                thread {
+                    try {
+                        val raw = clearDiagnosticCodes()
+                        append("استجابة المسح:\n$raw")
+                    } catch (e: Exception) {
+                        append("فشل المسح: ${e.message}")
+                    }
+                }
+            }.show()
+    }
+
+    private fun clearDiagnosticCodes(): String {
+        if (!adapterSupportsCanHeaders) {
+            return send("04", 5000)
+        }
+
+        val txSetup = send("ATSH7DF", 1800)
+        if (!txSetup.contains("OK", ignoreCase = true)) {
+            throw java.io.IOException("تعذر تهيئة رأس إرسال CAN للحذف: ${txSetup.trim()}")
+        }
+        val rxSetup = send("ATCRA7E8", 1800)
+        if (!rxSetup.contains("OK", ignoreCase = true)) {
+            send("ATSH7E0", 1800)
+            send("ATCRA", 1800)
+            throw java.io.IOException("تعذر تهيئة مرشح الرد CAN للحذف: ${rxSetup.trim()}")
+        }
+
+        var completed = false
+        try {
+            return send("04", 5000).also { completed = true }
+        } finally {
+            if (completed) {
+                val txReset = send("ATSH7E0", 1800)
+                val rxReset = send("ATCRA", 1800)
+                if (!txReset.contains("OK", ignoreCase = true) ||
+                    !rxReset.contains("OK", ignoreCase = true)
+                ) {
+                    throw java.io.IOException("تعذر استعادة إعدادات CAN الافتراضية للمحرك.")
+                }
+            }
+        }
     }
 
     override fun onRequestPermissionsResult(
